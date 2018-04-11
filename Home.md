@@ -1,2 +1,9 @@
-Welcome to the liquor-shop wiki!
+## Welcome to the liquor-shop wiki!
+
 It is an application based on EmberJS and uses Ember Data very extensively. The persistence layer is ember-firebase.
+
+The _models_ in the app are:
+
+1. Liquor
+2. Comment
+3. Tag
