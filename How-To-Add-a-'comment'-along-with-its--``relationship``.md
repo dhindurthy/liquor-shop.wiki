@@ -1,6 +1,6 @@
 Below is the code responsible for adding the comment when you visit a specific liquor item.
 
-                `submitComment: function(id){
+                submitComment: function(id){
 			var message = this.get('message');
 			if(Ember.isPresent(message)){
 				let liquor = this.get('store').peekRecord('liquor', id);
@@ -14,6 +14,5 @@ Below is the code responsible for adding the comment when you visit a specific l
 					liquor.save();
 				});
 			}
-
 			this.set('message','');
-		},`
+		}
