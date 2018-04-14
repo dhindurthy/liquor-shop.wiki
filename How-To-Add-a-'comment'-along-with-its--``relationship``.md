@@ -1,6 +1,6 @@
 Below is the code responsible for adding the comment when you visit a specific liquor item.
 
-                
+ Add a comment:
 			if(Ember.isPresent(message)){
 				let liquor = this.get('store').peekRecord('liquor', liquorId);
 				var id_new = Math.random().toString(30).substr(2, 7);
